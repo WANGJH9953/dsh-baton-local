@@ -1,0 +1,71 @@
+{
+  "name": "dsh-baton-local",
+  "version": "0.1.0",
+  "description": "Hand a task from one DeepSeek Harness conversation to another: the target opens in the sidebar, runs live, and returns the reply, changed files and test results. Adapted from dsh-baton to work entirely inside DeepSeek Harness.",
+  "type": "module",
+  "main": "lib/index.js",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "default": "./lib/client.js"
+    },
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "lib",
+    "scripts",
+    "upstream",
+    "UPSTREAM.md",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "locale/*.json"
+  ],
+  "license": "MIT",
+  "dsh": {
+    "manifestVersion": 1,
+    "engines": {
+      "dsh": ">=0.3.0-rc.4"
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-chat",
+        "@deepseek-ai/dsh-client-ui-primitives"
+      ]
+    }
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "baton",
+    "relay"
+  ],
+  "engines": {
+    "node": ">=22.15"
+  },
+  "scripts": {
+    "sync-upstream": "node scripts/sync-upstream.mjs",
+    "check": "for f in lib/*.js lib/*.mjs; do node --check \"$f\" || exit 1; done"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WANGJH9953/dsh-baton-local.git"
+  },
+  "homepage": "https://github.com/WANGJH9953/dsh-baton-local#readme",
+  "bugs": {
+    "url": "https://github.com/WANGJH9953/dsh-baton-local/issues"
+  }
+}

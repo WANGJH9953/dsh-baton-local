@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "dsh-baton local",
+    "description": "Hand a task from this conversation to another DeepSeek Harness conversation: it opens in the sidebar, runs live, and returns the reply, changed files and test results. The model uses the dsh_* tools; choose the target model, reasoning effort, workspace and checks per call."
+  }
+}

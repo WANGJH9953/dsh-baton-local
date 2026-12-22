@@ -1,0 +1,4 @@
+# dsh-baton-local bundle layer: mounts the single host plugin row.
+- insert:
+    - id: dsh-baton-local
+      name: dsh-baton-local

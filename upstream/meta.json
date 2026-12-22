@@ -1,0 +1,13 @@
+{
+  "repo": "JialaoLiu/dsh-baton",
+  "version": "0.7.1",
+  "ref": "v0.7.1",
+  "commit": "86e1ae9b1065fd916a028d492e776c8f7daa2eca",
+  "synced_at": "2026-12-22",
+  "files": [
+    { "upstream": "host/lib/index.js", "local": "lib/index.js", "base": "upstream/base/host-lib-index.js" },
+    { "upstream": "host/lib/client.js", "local": "lib/client.js", "base": "upstream/base/host-lib-client.js" },
+    { "upstream": "src/core.mjs", "local": "lib/core.mjs", "base": "upstream/base/src-core.mjs" },
+    { "upstream": "src/evidence.mjs", "local": "lib/evidence.mjs", "base": "upstream/base/src-evidence.mjs" }
+  ]
+}
